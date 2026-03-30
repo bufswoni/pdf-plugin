@@ -1,0 +1,8 @@
+{
+  "name": "pdf-plugin",
+  "description": "PDF analysis toolkit: summarize, extract data, compare, convert to reports, Q&A, and analyze academic papers",
+  "version": "1.0.0",
+  "author": {
+    "name": "seongwoneum"
+  }
+}
